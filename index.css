@@ -1,0 +1,67 @@
+body {
+  background-color: #000000; 
+  color: #000000; 
+}
+
+header {
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 0;
+  z-index: 1000; 
+  background: linear-gradient(90deg, #ffd90073, #0058b780);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #FFD700; 
+}
+
+section {
+  padding: 50px 20px;
+ 
+  color: white;
+}
+
+#about p {
+  font-size: 18px; 
+  line-height: 1.6; 
+  font-family: 'Roboto', sans-serif; 
+}
+
+#about h2 {
+  font-size: 32px; 
+  font-family: 'Bebas Neue', sans-serif;
+  text-align: center;
+}
+
+#about p {
+  text-align: justify;
+  font-family: "Times New Roman", serif;
+  font-size: 14pt;
+  line-height: 1;
+}
+
+#about a {
+  font-weight: bold;
+  color: inherit;
+  text-decoration: none;
+}
+
